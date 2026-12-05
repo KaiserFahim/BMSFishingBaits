@@ -1,0 +1,13 @@
+name: BMSFishingBaits
+version: 1.4.1
+main: BMSFishingBaits
+api-version: '26.2'
+depend: [PyroFishingPro]
+commands:
+  fishingrods:
+    description: View or upgrade your BMS fishing rod.
+    usage: /fishingrods [list|upgrade]
+
+
+
+

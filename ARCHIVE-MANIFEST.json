@@ -1,0 +1,29 @@
+{
+  "name": "BMSFishingBaits",
+  "repo": "BMSFishingBaits",
+  "version": "1.4.1",
+  "live": true,
+  "artifact": "artifacts/BMSFishingBaits-1.4.1.jar",
+  "sha256": "0db8c5c4351b95aa4dc795cc5c0760f0d8497dc51817de7a62af485e37cf8025",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "BMSFishingBaits",
+      "source": "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-06\\can-you-access-this-api-key-4\\work\\pyro-icons\\BMSFishingBaits.java",
+      "sha256": "456b5b8707c8c661364a87b386f870f6f9e72bad89f51ae487c45ee376afc92f",
+      "alternatives": []
+    },
+    {
+      "class": "FishingRodProgression",
+      "source": "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-06\\can-you-access-this-api-key-4\\work\\pyro-icons\\FishingRodProgression.java",
+      "sha256": "2efecdf36fc94bfe935d16594a4db520885c0710b3a63acc0fd4d1da7c80ae57",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-06\\can-you-access-this-api-key-4\\work\\pyro-icons\\BMSFishingBaits-1.4.1.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
